@@ -4,7 +4,7 @@
 <rect width="1200" height="540" rx="8" fill="#172d25"/>
 <style>text{font-family:Arial,sans-serif;fill:#f3f0e7}.label{font-family:monospace;font-size:13px;letter-spacing:1.5px;fill:#b2c6b8}</style>
 <text x="42" y="38" class="label">CONTRIBUTION TOPOGRAPHY / ONE COLUMN PER DAY</text>
-<text x="42" y="81" font-size="28" font-weight="700">993 contributions. A year of building.</text>
+<text x="42" y="81" font-size="28" font-weight="700">997 contributions. A year of building.</text>
 <path d="M42 107H1158" stroke="#b2c6b8" stroke-opacity=".2"/>
 <g><title>2025-12-06: 0 contributions</title>
 <path d="M149.0,233.0l8,4v1.0l-8,-4Z" fill="#294238" opacity=".45"/>
@@ -1282,10 +1282,10 @@
 <path d="M692.7,387.4l8,4v1.0l-8,-4Z" fill="#294238" opacity=".45"/>
 <path d="M700.7,391.4l8,-4v1.0l-8,4Z" fill="#294238" opacity=".7"/>
 <path d="M692.7,387.4l8,-4l8,4l-8,4Z" fill="#294238" stroke="#172d25" stroke-width=".5"/></g>
-<g><title>2026-11-26: 3 contributions</title>
-<path d="M1062.5,380.9l8,4v7.7l-8,-4Z" fill="#537c4d" opacity=".45"/>
-<path d="M1070.5,384.9l8,-4v7.7l-8,4Z" fill="#537c4d" opacity=".7"/>
-<path d="M1062.5,380.9l8,-4l8,4l-8,4Z" fill="#537c4d" stroke="#172d25" stroke-width=".5"/></g>
+<g><title>2026-11-26: 4 contributions</title>
+<path d="M1062.5,378.7l8,4v9.9l-8,-4Z" fill="#537c4d" opacity=".45"/>
+<path d="M1070.5,382.7l8,-4v9.9l-8,4Z" fill="#537c4d" opacity=".7"/>
+<path d="M1062.5,378.7l8,-4l8,4l-8,4Z" fill="#537c4d" stroke="#172d25" stroke-width=".5"/></g>
 <g><title>2026-10-28: 3 contributions</title>
 <path d="M974.7,381.5l8,4v7.7l-8,-4Z" fill="#537c4d" opacity=".45"/>
 <path d="M982.7,385.5l8,-4v7.7l-8,4Z" fill="#537c4d" opacity=".7"/>
@@ -1302,6 +1302,10 @@
 <path d="M711.2,390.0l8,4v1.0l-8,-4Z" fill="#294238" opacity=".45"/>
 <path d="M719.2,394.0l8,-4v1.0l-8,4Z" fill="#294238" opacity=".7"/>
 <path d="M711.2,390.0l8,-4l8,4l-8,4Z" fill="#294238" stroke="#172d25" stroke-width=".5"/></g>
+<g><title>2026-12-03: 1 contributions</title>
+<path d="M1081.0,388.0l8,4v3.2l-8,-4Z" fill="#537c4d" opacity=".45"/>
+<path d="M1089.0,392.0l8,-4v3.2l-8,4Z" fill="#537c4d" opacity=".7"/>
+<path d="M1081.0,388.0l8,-4l8,4l-8,4Z" fill="#537c4d" stroke="#172d25" stroke-width=".5"/></g>
 <g><title>2026-11-04: 14 contributions</title>
 <path d="M993.2,359.7l8,4v32.1l-8,-4Z" fill="#84af59" opacity=".45"/>
 <path d="M1001.2,363.7l8,-4v32.1l-8,4Z" fill="#84af59" opacity=".7"/>
@@ -1418,10 +1422,10 @@
 <path d="M858.8,406.4l8,4v5.4l-8,-4Z" fill="#537c4d" opacity=".45"/>
 <path d="M866.8,410.4l8,-4v5.4l-8,4Z" fill="#537c4d" opacity=".7"/>
 <path d="M858.8,406.4l8,-4l8,4l-8,4Z" fill="#537c4d" stroke="#172d25" stroke-width=".5"/></g>
-<g><title>2026-12-01: 0 contributions</title>
-<path d="M1053.0,412.2l8,4v1.0l-8,-4Z" fill="#294238" opacity=".45"/>
-<path d="M1061.0,416.2l8,-4v1.0l-8,4Z" fill="#294238" opacity=".7"/>
-<path d="M1053.0,412.2l8,-4l8,4l-8,4Z" fill="#294238" stroke="#172d25" stroke-width=".5"/></g>
+<g><title>2026-12-01: 1 contributions</title>
+<path d="M1053.0,410.0l8,4v3.2l-8,-4Z" fill="#537c4d" opacity=".45"/>
+<path d="M1061.0,414.0l8,-4v3.2l-8,4Z" fill="#537c4d" opacity=".7"/>
+<path d="M1053.0,410.0l8,-4l8,4l-8,4Z" fill="#537c4d" stroke="#172d25" stroke-width=".5"/></g>
 <g><title>2026-11-02: 0 contributions</title>
 <path d="M965.2,412.8l8,4v1.0l-8,-4Z" fill="#294238" opacity=".45"/>
 <path d="M973.2,416.8l8,-4v1.0l-8,4Z" fill="#294238" opacity=".7"/>
@@ -1454,10 +1458,10 @@
 <path d="M932.7,421.2l8,4v1.0l-8,-4Z" fill="#294238" opacity=".45"/>
 <path d="M940.7,425.2l8,-4v1.0l-8,4Z" fill="#294238" opacity=".7"/>
 <path d="M932.7,421.2l8,-4l8,4l-8,4Z" fill="#294238" stroke="#172d25" stroke-width=".5"/></g>
-<g><title>2026-11-30: 0 contributions</title>
-<path d="M1039.0,423.2l8,4v1.0l-8,-4Z" fill="#294238" opacity=".45"/>
-<path d="M1047.0,427.2l8,-4v1.0l-8,4Z" fill="#294238" opacity=".7"/>
-<path d="M1039.0,423.2l8,-4l8,4l-8,4Z" fill="#294238" stroke="#172d25" stroke-width=".5"/></g>
+<g><title>2026-11-30: 1 contributions</title>
+<path d="M1039.0,421.0l8,4v3.2l-8,-4Z" fill="#537c4d" opacity=".45"/>
+<path d="M1047.0,425.0l8,-4v3.2l-8,4Z" fill="#537c4d" opacity=".7"/>
+<path d="M1039.0,421.0l8,-4l8,4l-8,4Z" fill="#537c4d" stroke="#172d25" stroke-width=".5"/></g>
 <g><title>2026-11-01: 3 contributions</title>
 <path d="M951.2,417.1l8,4v7.7l-8,-4Z" fill="#537c4d" opacity=".45"/>
 <path d="M959.2,421.1l8,-4v7.7l-8,4Z" fill="#537c4d" opacity=".7"/>
@@ -1479,6 +1483,6 @@
 <path d="M1033.0,438.2l8,-4v1.0l-8,4Z" fill="#294238" opacity=".7"/>
 <path d="M1025.0,434.2l8,-4l8,4l-8,4Z" fill="#294238" stroke="#172d25" stroke-width=".5"/></g>
 <path d="M42 477H1158" stroke="#b2c6b8" stroke-opacity=".2"/>
-<text x="42" y="512" class="label">2025-11-30 → 2026-12-02</text>
+<text x="42" y="512" class="label">2025-11-30 → 2026-12-03</text>
 <text x="1158" y="512" text-anchor="end" class="label">PEAK 45 / DAY · LINEAR HEIGHT</text>
 </svg>
